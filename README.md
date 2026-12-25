@@ -1,35 +1,302 @@
-# Konrad Malinowski
+<div align="center">
 
-Full-stack developer from Zduńska Wola, Poland. I work with Java, Spring Boot and Angular, and I build LLM features and test how secure they are.
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=3B82F6&center=true&vCenter=true&repeat=true&width=750&lines=AI+Solution+Architect+%7C+Full-Stack+Developer" alt="Typing SVG" />
 
-I have worked with [Aibron](https://demo.educomfee.com) since January 2025, first as an intern and since June 2025 as a freelance engineer. I am also finishing a technical school with an IT specialisation (2023 to 2028).
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/konradxmalinowski)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:malinowski.konrad45@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/konradxmalinowski)
 
-[Portfolio](https://konrad.malinowski.ct8.pl) · [LinkedIn](https://www.linkedin.com/in/konradxmalinowski/) · [malinowski.konrad45@gmail.com](mailto:malinowski.konrad45@gmail.com)
+</div>
 
-## Projects
+---
 
-| | What it does | Built with |
-|---|---|---|
-| **[Lendly](https://github.com/konradxmalinowski/lendly)**<br>[lendly.com.pl](https://lendly.com.pl) | Marketplace for lending things between neighbours: map search, reservations that cannot overlap, MFA, listings drafted from a photo. Team of three, finalist of the Future Smart City 2026 hackathon. | Java 21, Spring Boot, Angular, PostgreSQL |
-| **[LLM Security Scanner](https://github.com/konradxmalinowski/llm-security-scanner)**<br>[docs](https://konradxmalinowski.github.io/llm-security-scanner/) | CLI that sends 67 attacks from the OWASP Top 10 for LLMs 2025 to an app and judges the answers with rule-based detectors and a local model. On PyPI, with SARIF output for CI. | Python, asyncio, Ollama, Docker |
-| **[GymTracker](https://github.com/konradxmalinowski/gymtracker)**<br>[page](https://konradxmalinowski.github.io/gymtracker/) | Workout log for Android that works without signal. Logging a set takes 2-3 seconds, 2791 exercises, no account. | Kotlin, Jetpack Compose, Room, Hilt |
-| **[ZSE Avatar](https://github.com/konradxmalinowski/zse-avatar)**<br>[page](https://konradxmalinowski.github.io/zse-avatar/en/) | Talking avatar that answers questions about my school. Speech, model and lip-sync run locally on one 8 GB graphics card. | Python, Whisper, RAG, Ollama, WebRTC |
-| **[StudyLodz](https://github.com/konradxmalinowski/StudyLodz)**<br>[page](https://konradxmalinowski.github.io/StudyLodz/en/) | App for students moving to Łódź: universities, costs, scholarships, discounts. Top 3 of 13 teams at a University of Łódź hackathon. | React Native, Expo, TypeScript |
-| **[CWM](https://github.com/konradxmalinowski/cwm)** | Desktop app and CLI for managing the configuration of AI coding tools, with a diff and a backup before every write. | Electron, Angular, TypeScript |
+## About Me
 
-## Commercial work
+**Full-Stack Developer** with commercial experience building enterprise microservices (**Java · Spring Boot · Angular**) at Aibron, and a growing focus on **AI engineering** - RAG pipelines, vector databases, MCP-based agent systems, and AI workflow automation with n8n and LangChain.
 
-**Aibron, Full-Stack / Agentic AI Engineer.** I co-develop Educomfee, a platform for schools and tutoring businesses. Spring Boot microservices with RabbitMQ, Eureka and Config Server, an Angular frontend, tests in JUnit, Playwright and k6, delivery through GitLab CI/CD and Docker, monitoring with Zabbix and Wazuh.
+### What Drives Me
 
-**Freelance web developer.** Websites for local businesses and [the website of my school](https://zse-zdwola.pl) on WordPress with custom PHP.
+I approach technology pragmatically: the right tool for the problem, not loyalty to a single stack. Whether it's designing decoupled microservices or wiring up intelligent agent workflows, I believe good engineering should make systems simpler, faster, and easier to trust.
 
-## Skills
+---
 
-- **Backend:** Java, Spring Boot, Python, Node.js, PostgreSQL, MySQL, RabbitMQ
-- **Frontend and mobile:** Angular, React, TypeScript, React Native, Kotlin
-- **AI:** RAG, MCP, tool calling, LangChain, Spring AI, Ollama, OWASP Top 10 for LLMs
-- **Delivery:** Docker, Linux, GitLab CI/CD, GitHub Actions, Playwright, k6
+## Featured Projects
 
-## Certificates
+<table>
+<tr>
+<td width="50%">
 
-INF.03 Web Development and Databases (Polish national exam, August 2026) · Vector Search and Embeddings (Google) · Model Context Protocol: Advanced Topics (Anthropic) · React, The Complete Guide (Udemy)
+### [Educomfee](http://demo.educomfee.com)
+**Enterprise Microservices Platform**
+
+Enterprise-grade application co-created at **Aibron**, built on a scalable, modular microservices pattern.
+
+**Highlights:**
+- High-performance Spring Boot backend with async messaging via RabbitMQ
+- Modular Angular frontend integrated with RESTful APIs
+- Automated GitLab CI/CD, deployment via Docker, Nginx & Proxmox
+- Quality assured with k6 load tests and Playwright E2E tests
+
+**Tech Stack:** Java, Spring Boot, Angular, RabbitMQ, PostgreSQL, MySQL, Docker
+
+</td>
+<td width="50%">
+
+### [LLM Security Scanner](https://github.com/konradxmalinowski/llm-security-scanner)
+**AI Red Teaming CLI Tool**
+
+A Python CLI that tests LLM-based applications against the full OWASP Top 10 for LLMs 2025 framework - runnable locally or from CI/CD.
+
+**Highlights:**
+- 51+ automated attack payloads across LLM01–LLM10
+- Local Ollama model as LLM-as-a-judge (offline-first, no cloud APIs)
+- SARIF/HTML/JSON/MD reports, baseline tracking & trend dashboard
+- Ready-made GitHub Actions & GitLab CI templates, published to PyPI & GHCR
+
+**Tech Stack:** Python, httpx, Pydantic v2, Ollama, Rich, Docker
+
+</td>
+</tr>
+</table>
+
+---
+
+## Tech Stack
+
+<div align="center">
+
+### Backend & Enterprise
+<table>
+<tr>
+<td align="center" width="96">
+<img src="https://skillicons.dev/icons?i=java" width="48" height="48" alt="Java" />
+<br>Java
+</td>
+<td align="center" width="96">
+<img src="https://skillicons.dev/icons?i=spring" width="48" height="48" alt="Spring Boot" />
+<br>Spring Boot
+</td>
+<td align="center" width="96">
+<img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" alt="Node.js" />
+<br>Node.js
+</td>
+<td align="center" width="96">
+<img src="https://skillicons.dev/icons?i=rabbitmq" width="48" height="48" alt="RabbitMQ" />
+<br>RabbitMQ
+</td>
+<td align="center" width="96">
+<img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="Python" />
+<br>Python
+</td>
+<td align="center" width="96">
+<img src="https://skillicons.dev/icons?i=fastapi" width="48" height="48" alt="FastAPI" />
+<br>FastAPI
+</td>
+<td align="center" width="96">
+<img src="https://skillicons.dev/icons?i=flask" width="48" height="48" alt="Flask" />
+<br>Flask
+</td>
+<td align="center" width="96">
+<img src="https://skillicons.dev/icons?i=django" width="48" height="48" alt="Django" />
+<br>Django
+</td>
+</tr>
+</table>
+
+### Frontend
+<table>
+<tr>
+<td align="center" width="96">
+<img src="https://skillicons.dev/icons?i=angular" width="48" height="48" alt="Angular" />
+<br>Angular
+</td>
+<td align="center" width="96">
+<img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React" />
+<br>React
+</td>
+<td align="center" width="96">
+<img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript" />
+<br>TypeScript
+</td>
+<td align="center" width="96">
+<img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" />
+<br>JavaScript
+</td>
+<td align="center" width="96">
+<img src="https://skillicons.dev/icons?i=redux" width="48" height="48" alt="Redux" />
+<br>Redux
+</td>
+<td align="center" width="96">
+<img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48" alt="TailwindCSS" />
+<br>Tailwind
+</td>
+<td align="center" width="96">
+<img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML5" />
+<br>HTML5
+</td>
+<td align="center" width="96">
+<img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS3" />
+<br>CSS3
+</td>
+</tr>
+</table>
+
+### AI & Automation
+<table>
+<tr>
+<td align="center" width="96">
+<img src="https://unpkg.com/@lobehub/icons-static-png@latest/dark/langchain-color.png" width="48" height="48" alt="LangChain" />
+<br>LangChain
+</td>
+<td align="center" width="96">
+<img src="https://unpkg.com/@lobehub/icons-static-png@latest/dark/langgraph-color.png" width="48" height="48" alt="LangGraph" />
+<br>LangGraph
+</td>
+<td align="center" width="96">
+<img src="https://unpkg.com/@lobehub/icons-static-png@latest/dark/llamaindex-color.png" width="48" height="48" alt="LlamaIndex" />
+<br>LlamaIndex
+</td>
+<td align="center" width="96">
+<img src="https://unpkg.com/@lobehub/icons-static-png@latest/dark/n8n-color.png" width="48" height="48" alt="n8n" />
+<br>n8n
+</td>
+<td align="center" width="96">
+<img src="https://img.shields.io/badge/-FF6F00?style=flat-square" width="48" height="48" alt="ChromaDB" />
+<br>ChromaDB
+</td>
+<td align="center" width="96">
+<img src="https://unpkg.com/@lobehub/icons-static-png@latest/dark/mcp.png" width="48" height="48" alt="Model Context Protocol" />
+<br>MCP
+</td>
+</tr>
+</table>
+
+### Databases
+<table>
+<tr>
+<td align="center" width="96">
+<img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="PostgreSQL" />
+<br>PostgreSQL
+</td>
+<td align="center" width="96">
+<img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="MySQL" />
+<br>MySQL
+</td>
+<td align="center" width="96">
+<img src="https://skillicons.dev/icons?i=redis" width="48" height="48" alt="Redis" />
+<br>Redis
+</td>
+<td align="center" width="96">
+<img src="https://skillicons.dev/icons?i=prisma" width="48" height="48" alt="Prisma" />
+<br>Prisma
+</td>
+<td align="center" width="96">
+<img src="https://skillicons.dev/icons?i=elasticsearch" width="48" height="48" alt="Elasticsearch" />
+<br>Elasticsearch
+</td>
+</tr>
+</table>
+
+### DevOps & Testing
+<table>
+<tr>
+<td align="center" width="96">
+<img src="https://skillicons.dev/icons?i=docker" width="48" height="48" alt="Docker" />
+<br>Docker
+</td>
+<td align="center" width="96">
+<img src="https://skillicons.dev/icons?i=nginx" width="48" height="48" alt="Nginx" />
+<br>Nginx
+</td>
+<td align="center" width="96">
+<img src="https://skillicons.dev/icons?i=gitlab" width="48" height="48" alt="GitLab CI/CD" />
+<br>GitLab CI/CD
+</td>
+<td align="center" width="96">
+<img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" />
+<br>Git
+</td>
+<td align="center" width="96">
+<img src="https://skillicons.dev/icons?i=linux" width="48" height="48" alt="Linux" />
+<br>Linux
+</td>
+<td align="center" width="96">
+<img src="https://img.shields.io/badge/-2EAD33?style=flat-square&logo=playwright&logoColor=white" width="48" height="48" alt="Playwright" />
+<br>Playwright
+</td>
+<td align="center" width="96">
+<img src="https://img.shields.io/badge/-7D64FF?style=flat-square&logo=k6&logoColor=white" width="48" height="48" alt="k6" />
+<br>k6
+</td>
+</tr>
+</table>
+
+</div>
+---
+
+## Current Focus & Interests
+
+```javascript
+const konrad = {
+    currentStatus: "Full-Stack Developer & Systems Architect @ Aibron",
+    focusAreas: ["Enterprise Microservices", "AI Engineering", "Process Automation"],
+    learning: ["RAG Pipelines", "MCP Agent Systems", "Vector Databases"],
+    certifications: ["Anthropic - MCP Advanced Topics", "Claude Code 101", "Google - Vector Search & Embeddings"],
+    achievement: "TOP 3 Finalist - APPetyt na studiowanie w Łodzi (hackathon, Nov 2025)",
+    futureGoals: ["Build production-grade AI agent systems", "Master system architecture at scale"]
+};
+```
+
+---
+
+## Beyond Code
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="25%">
+<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaTVycjh1ejFydnBtcHBraWZiOXNxazhlN3kyOTRsMXc2YjV5NDFkZSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qgQUggAC3Pfv687qPC/giphy.gif" width="100" /><br>
+<b>IT & Programming</b><br>
+Learning & building
+</td>
+<td align="center" width="25%">
+<img src="https://media.giphy.com/media/XdXds38x6m7iVaw7Zv/giphy.gif" width="100" /><br>
+<b>Volleyball</b><br>
+On the court
+</td>
+<td align="center" width="25%">
+<img src="https://media.giphy.com/media/HevSXCLMyyXaPU1OB6/giphy.gif" width="100" /><br>
+<b>Basketball</b><br>
+Shooting hoops
+</td>
+<td align="center" width="25%">
+<img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExdmJ0cnIxMjRkaTJ1NmF0NjgxYjFveGYwdnN1bmF5MWtkMHRuNGt0OCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3o6ZsYzuLyRfSGX4f6/giphy.gif" width="100" /><br>
+<b>Gym</b><br>
+Lifting heavy
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+## Let's Connect
+
+<div align="center">
+
+I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_with_me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/konradxmalinowski)
+[![Email](https://img.shields.io/badge/Email-Write_to_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:malinowski.konrad45@gmail.com)
+
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=konradxmalinowski&label=Profile%20Views&color=3B82F6&style=flat-square" alt="Profile Views" />
+
+</div>
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=3B82F6&height=100&section=footer" width="100%"/>
+</div>
