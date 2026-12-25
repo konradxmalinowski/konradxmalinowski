@@ -48,7 +48,7 @@ Enterprise-grade application co-created at **Aibron**, built on a scalable, modu
 A Python CLI that tests LLM-based applications against the full OWASP Top 10 for LLMs 2025 framework - runnable locally or from CI/CD.
 
 **Highlights:**
-- 51+ automated attack payloads across LLM01–LLM10
+- 67 automated attack payloads across LLM01–LLM10
 - Local Ollama model as LLM-as-a-judge (offline-first, no cloud APIs)
 - SARIF/HTML/JSON/MD reports, baseline tracking & trend dashboard
 - Ready-made GitHub Actions & GitLab CI templates, published to PyPI & GHCR
