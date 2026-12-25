@@ -238,7 +238,7 @@ A Python CLI that tests LLM-based applications against the full OWASP Top 10 for
 
 ```javascript
 const konrad = {
-    currentStatus: "Full-Stack Developer & Systems Architect @ Aibron",
+    currentStatus: "Full-Stack Developer & AI Engineer @ Aibron",
     focusAreas: ["Enterprise Microservices", "AI Engineering", "Process Automation"],
     learning: ["RAG Pipelines", "MCP Agent Systems", "Vector Databases"],
     certifications: ["Anthropic - MCP Advanced Topics", "Claude Code 101", "Google - Vector Search & Embeddings"],
