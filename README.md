@@ -57,6 +57,24 @@ A Python CLI that tests LLM-based applications against the full OWASP Top 10 for
 
 </td>
 </tr>
+<tr>
+<td colspan="2">
+
+### [PC Architect](https://pc-architect.pl)
+**Computer Configurator with a 3D View**
+
+My own product, live at [pc-architect.pl](https://pc-architect.pl) (in Polish). You build a computer from real parts and see whether they fit before you buy them.
+
+**Highlights:**
+- 29,336 parts with rule-based checks of socket, BIOS, memory, dimensions and power connectors
+- 3D view of the whole build in three.js, drawn from part dimensions, with a step-by-step assembly guide
+- AI assistant that edits the build through tool calls; larger changes wait for the user's approval
+- Stripe subscriptions with monthly and yearly billing, installable as a PWA
+
+**Tech Stack:** Java, Spring Boot 4, PostgreSQL, React 19, TypeScript, three.js, OpenAI API, Stripe
+
+</td>
+</tr>
 </table>
 
 ---
